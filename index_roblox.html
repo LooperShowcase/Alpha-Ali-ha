@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>روبلوكس — موقعي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style_roblox.css" />
+  </head>
+  <body>
+    <div class="stars"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">🎮 روبلوكس</a>
+        <nav class="nav">
+          <a href="#home">الرئيسية</a>
+          <a href="#games">الألعاب</a>
+          <a href="#create">الإنشاء</a>
+          <a href="#community">المجتمع</a>
+          <a href="#download" class="cta">تحميل</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 class="fade-in-up">انضم إلى عالم روبلوكس 🌟</h1>
+            <p class="fade-in-up" style="animation-delay: 0.2s">
+              اكتشف ملايين الألعاب، اصنع تجاربك الخاصة وتشارك مع أصدقائك في عالم
+              واسع من الإبداع.
+            </p>
+            <p><a class="btn btn-glow" href="#games">ابدأ اللعب الآن</a></p>
+          </div>
+          <div class="hero-media fade-in-right">
+            <div class="img-wrapper">
+              <img
+                src="https://t3.rbxcdn.com/180DAY-2c1129a448e74940038294483f07d5a6"
+                alt="صورة روبلوكس"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="games" class="container features">
+        <h2>⚡ أشهر الألعاب</h2>
+        <div class="cards">
+          <article class="card card-hover">
+            <div class="card-icon">🏃</div>
+            <h3>مغامرة البقاء</h3>
+            <p>انطلق في مغامرة مع لاعبين آخرين وحاول البقاء حتى النهاية.</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-icon">🏗️</div>
+            <h3>عالم الإبداع</h3>
+            <p>ابنِ مدينتك، صمم لعبتك وشاركها مع الجميع.</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-icon">🏎️</div>
+            <h3>سباقات مذهلة</h3>
+            <p>تنافس في مضامير سريعة واذهب إلى خط النهاية أولاً.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="create" class="container about">
+        <h2>✨ الإنشاء في روبلوكس</h2>
+        <p>
+          يوفر روبلوكس أدوات بسيطة وقوية لإنشاء الألعاب بواجهة مرئية وبرمجة
+          بسيطة. يمكنك تعلم الأساسيات بسرعة والبدء في نشر ألعابك.
+        </p>
+        <div class="features-grid">
+          <div class="feature-item">
+            <span class="feature-icon">💡</span>
+            <h4>أفكار لا محدودة</h4>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🛠️</span>
+            <h4>أدوات احترافية</h4>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon">🌍</span>
+            <h4>مشاركة عالمية</h4>
+          </div>
+        </div>
+      </section>
+
+      <section id="community" class="container community">
+        <h2>المجتمع والسلامة</h2>
+        <p>
+          روبلوكس يولي أهمية للسلامة. اعرف كيفية حماية حسابك وتواصل مع مجتمع
+          صديق وآمن.
+        </p>
+      </section>
+
+      <section id="download" class="container download">
+        <h2>📥 تحميل روبلوكس</h2>
+        <p>قم بتحميل التطبيق للعب على الحاسوب أو الهاتف.</p>
+        <div class="download-links">
+          <a class="download-btn btn-pulse" href="#">💻 تحميل للحاسوب</a>
+          <a class="download-btn btn-pulse" href="#">📱 تحميل للهاتف</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> روبلوكس — موقع تجريبي</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear()
+    </script>
+  </body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Improved Site</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">MySite</a>
+        <nav class="nav">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Welcome to My Site</h1>
+            <p>
+              Roblox is a fun online world where you can play games, create your
+              own adventures, and explore with friends. It’s full of creativity
+              and exciting experiences for everyone.
+            </p>
+            <p><a class="btn" href="#features">Explore Now</a></p>
+          </div>
+          <div class="hero-media" aria-hidden="true">
+            <a href="https://www.roblox.com/"><img
+              src="https://t3.rbxcdn.com/180DAY-2c1129a448e74940038294483f07d5a6"
+              alt="Roblox preview"
+            /></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="container features">
+        <h2>Features</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Create</h3>
+            <p>Create your own games and worlds with a simple toolbox.</p>
+          </article>
+          <article class="card">
+            <h3>Play</h3>
+            <p>Play thousands of games made by the community.</p>
+          </article>
+          <article class="card">
+            <h3>Share</h3>
+            <p>Share experiences with friends and meet new people.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h2>About</h2>
+        <p style="color: orange">
+          Built with a simple, clean layout that works well on mobile and
+          desktop. Customize colors and content as you like.
+        </p>
+      </section>
+    </main>
+    <img
+      width="100%"
+      src="https://images.squarespace-cdn.com/content/v1/55ef0e29e4b099e22cdc9eea/1707839497413-D0K4M4IEWY2YWU73RXVM/Banishers-Win64-Shipping_2024_01_26_21_52_13_919.jpg"
+      alt=""
+    />
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year"></span> Ali's Website. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // small script to set year
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
